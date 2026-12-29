@@ -1,0 +1,561 @@
+/* Палитра и базовые настройки */
+:root {
+  --bg: #07211c;
+  --bg-soft: #0d3329;
+  --gold: #ffd166;
+  --gold-soft: #fff0c2;
+  --red: #ff2e4c;
+  --green: #1fc16b;
+  --text: #fbf8f0;
+  --text-dim: #d7e2dc;
+  --radius: 28px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(900px 600px at 5% 0%, #1f9d63 0%, transparent 55%),
+    radial-gradient(800px 600px at 100% 12%, #d7263d 0%, transparent 55%),
+    radial-gradient(700px 500px at 50% 100%, #b8860b 0%, transparent 50%),
+    linear-gradient(180deg, #0a3a2c 0%, #0c2230 50%, #4a1020 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: "Manrope", system-ui, sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+/* Снег */
+.snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Общие элементы */
+.eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+
+h1,
+h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--gold-soft);
+}
+
+h1 {
+  font-size: clamp(3rem, 12vw, 6rem);
+  letter-spacing: 0.02em;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 8vw, 3.8rem);
+}
+
+.lead {
+  color: var(--text-dim);
+  font-size: clamp(1rem, 2.4vw, 1.15rem);
+  max-width: 34ch;
+  margin-top: 20px;
+}
+
+/* Первый экран */
+.hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+.scroll-hint {
+  margin-top: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.scroll-hint i {
+  display: block;
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(var(--gold), transparent);
+  animation: pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: translateY(-4px); }
+  50% { opacity: 1; transform: translateY(4px); }
+}
+
+/* Вступление */
+.intro {
+  width: min(100%, 820px);
+  margin: 0 auto 14vh;
+  padding: clamp(28px, 5vw, 48px);
+  text-align: center;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, rgba(21, 110, 70, 0.45), rgba(12, 36, 48, 0.75) 55%, rgba(150, 20, 40, 0.5));
+  border: 2px solid rgba(255, 209, 102, 0.55);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45), 0 0 0 5px rgba(255, 46, 76, 0.18);
+}
+
+.intro__text {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.35rem, 3.4vw, 1.9rem);
+  line-height: 1.4;
+  color: var(--text);
+}
+
+/* Карточки-поздравления: шахматный порядок, размытая обложка на фоне */
+.card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  width: min(100%, 1020px);
+  min-height: clamp(260px, 28vw, 380px);
+  margin-bottom: 12vh;
+  padding: clamp(34px, 6vw, 54px);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  border: 2px solid rgba(255, 209, 102, 0.6);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 0 0 0 5px rgba(255, 46, 76, 0.22);
+}
+
+/* размытая обложка на фоне */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -30px;
+  z-index: -2;
+  background-image: var(--cover);
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) brightness(0.6) saturate(1.15);
+  transform: scale(1.15);
+}
+
+/* затемнение и ёлочно-красный оттенок поверх обложки */
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(5, 20, 16, 0.35), rgba(5, 20, 16, 0.72)),
+    linear-gradient(115deg, rgba(31, 193, 107, 0.4), transparent 55%, rgba(255, 46, 76, 0.45));
+}
+
+.card--left {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.card--right {
+  margin-left: auto;
+  margin-right: 0;
+  text-align: right;
+}
+
+.card__body {
+  min-width: 0;
+}
+
+.card__text {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.5rem, 4.2vw, 2.35rem);
+  line-height: 1.34;
+  color: var(--text);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+
+.card__ref {
+  font-family: "Manrope", system-ui, sans-serif;
+  font-style: normal;
+  font-size: 0.5em;
+  vertical-align: super;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+/* Финал */
+.final {
+  text-align: center;
+  padding: 10vh 0 14vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.final .lead {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tickets {
+  margin: 44px 0 36px;
+  width: 100%;
+  max-width: 680px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(231, 194, 125, 0.25);
+}
+
+.tickets img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sources-title {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: clamp(0.8rem, 4vw, 2rem);
+  white-space: nowrap;
+}
+
+.sources-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Список источников */
+.sources-list {
+  list-style: none;
+  counter-reset: src;
+  display: grid;
+  gap: 8px;
+  width: min(100%, 560px);
+  margin: 26px auto 0;
+  padding: 0;
+  text-align: left;
+}
+
+.sources-list li {
+  counter-increment: src;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.15rem, 3vw, 1.55rem);
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.sources-list s {
+  opacity: 0.55;
+  text-decoration-color: var(--red);
+}
+
+.sources-list li::before {
+  content: "[" counter(src) "] ";
+  font-family: "Manrope", system-ui, sans-serif;
+  font-style: normal;
+  font-size: 0.62em;
+  vertical-align: super;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+/* Подсказка со стрелкой и подарок-коробка */
+.discover {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  width: min(100%, 560px);
+  margin: 36px auto 0;
+}
+
+.discover__hint {
+  text-align: left;
+  padding-bottom: 6px;
+}
+
+.discover__text {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.25rem, 3.2vw, 1.7rem);
+  color: var(--gold-soft);
+}
+
+.discover__arrow {
+  display: block;
+  width: clamp(110px, 24vw, 180px);
+  height: auto;
+  margin-top: 18px;
+  margin-left: 10px;
+  color: var(--gold);
+}
+
+.gift-btn {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  cursor: pointer;
+  outline: none;
+  flex-shrink: 0;
+}
+
+.gift {
+  position: relative;
+  display: block;
+  width: 124px;
+  height: 116px;
+}
+
+.gift__box {
+  position: absolute;
+  left: 12px;
+  bottom: 4px;
+  width: 100px;
+  height: 76px;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, transparent 41%, var(--gold) 41%, var(--gold) 59%, transparent 59%),
+    linear-gradient(160deg, #ff3b55, #a30f24);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.45), inset 0 -8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gift__box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 44%;
+  height: 12px;
+  background: var(--gold);
+  opacity: 0.92;
+}
+
+.gift__lid {
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 124px;
+  height: 28px;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, transparent 41%, var(--gold) 41%, var(--gold) 59%, transparent 59%),
+    linear-gradient(160deg, #ff5a70, #c2162f);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+  transform-origin: 10% 100%;
+  transition: transform 0.4s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+/* бант на крышке */
+.gift__lid::before,
+.gift__lid::after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  width: 25px;
+  height: 20px;
+  border: 4px solid var(--gold);
+  border-radius: 60% 60% 45% 45% / 70% 70% 35% 35%;
+  background: rgba(255, 209, 102, 0.15);
+}
+
+.gift__lid::before {
+  left: 26px;
+  transform: rotate(-24deg);
+}
+
+.gift__lid::after {
+  left: 70px;
+  transform: rotate(24deg);
+}
+
+/* крышка открывается и уходит вбок от стрелки */
+.gift-btn:hover .gift__lid,
+.gift-btn:focus-visible .gift__lid {
+  transform: translate(34px, -40px) rotate(32deg);
+}
+
+.gift-btn:hover .gift,
+.gift-btn:focus-visible .gift {
+  filter: drop-shadow(0 0 14px rgba(255, 209, 102, 0.45));
+}
+
+.gift__caption {
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border-bottom: 1px solid rgba(255, 209, 102, 0.5);
+  padding-bottom: 3px;
+}
+
+@media (max-width: 520px) {
+  .discover {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .discover__hint {
+    text-align: center;
+  }
+
+  .discover__arrow {
+    margin: 28px auto 0;
+    transform: rotate(55deg);
+    width: 96px;
+  }
+}
+
+/* Окошко с источниками и билетами */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.sources-toggle:checked ~ .modal {
+  display: flex;
+}
+
+.modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 14, 12, 0.78);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+}
+
+.modal__window {
+  position: relative;
+  max-width: 640px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+  padding: clamp(28px, 5vw, 44px);
+  border-radius: var(--radius);
+  background: linear-gradient(165deg, #123f31, #0c2430 55%, #5a1224);
+  border: 2px solid var(--gold);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6), 0 0 0 6px rgba(255, 46, 76, 0.25);
+}
+
+.modal__window h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-soft);
+}
+
+.modal__text {
+  margin-top: 18px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.modal__window .tickets {
+  margin: 26px auto 8px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 209, 102, 0.4);
+}
+
+.modal__close {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: linear-gradient(160deg, #1fc16b, #0f7a43);
+  color: #06261a;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 24px 0 36px;
+  color: var(--text-dim);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+}
+
+/* Появление при скролле */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Если анимация отключена в системе */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .scroll-hint i { animation: none; }
+}
+
+@media (max-width: 640px) {
+  .card {
+    min-height: 220px;
+    margin-bottom: 14vh;
+  }
+
+  .card--left { margin-right: 8%; }
+  .card--right { margin-left: 8%; }
+}

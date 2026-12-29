@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>С Новым годом, любимая</title>
+  <meta name="description" content="Подарок с Новым годом" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero reveal">
+      <p class="eyebrow">С Новым годом</p>
+      <h1>Для тебя</h1>
+      <p class="lead">Листай вниз — там тебя ждёт кое-что приятное.</p>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>листай</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- Вступление -->
+    <section class="intro reveal">
+      <p class="eyebrow">Поздравляю</p>
+      <p class="intro__text">Лягушка, с Новым годом! Спасибо тебе большое за этот год: за смех, тепло и за то, что ты всегда рядом, несмотря на то, что я не закрываю дверцы шкафа и крышку туалета (Вот такой вот я открытый человек). Хочу пожелать нам с тобой в новом году много радости, спокойствия и счастья. А впереди — небольшой подарок и несколько странных на первый взгляд слов, которые помогут мне выразить то, что я хочу сказать!</p>
+    </section>
+
+    <!-- Блоки-поздравления: от менее очевидных отсылок к самым узнаваемым -->
+    <section class="card card--left reveal" style="--cover: url('assets/covers/shagay.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Пусть всё плохое останется в старом году. А мы будем шагать дальше и не грустить» <span class="card__ref">[1]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--right reveal" style="--cover: url('assets/covers/kolyabelnaya.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Пусть новый год будет колыбельной для всех тревог: тихой, нежной и спокойной! А ты просто отдыхай» <span class="card__ref">[2]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--left reveal" style="--cover: url('assets/covers/plechiki.svg')">
+      <div class="card__body">
+        <p class="card__text">«Пусть в новом году всё в твоей жизни будет на своих плечиках: и платья, и планы, и настроение! А я всегда помогу, если будет нужно» <span class="card__ref">[3]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--right reveal" style="--cover: url('assets/covers/kukushka.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Пусть в новом году у тебя будет столько времени, сколько нужно, и столько счастья, сколько ты сможешь унести. Солнце моё, взгляни на меня — я всегда рядом» <span class="card__ref">[4]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--left reveal" style="--cover: url('assets/covers/obezoruzhena.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Когда мы ссоримся, я чувствую себя, будто я обезоружен... Потому что, ты всегда мне нужна» <span class="card__ref">[5]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--right reveal" style="--cover: url('assets/covers/vselennaya.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Мы с тобой — целая Вселенная, и в новом году она только продолжит расширяться» <span class="card__ref">[6]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--left reveal" style="--cover: url('assets/covers/dramy.jpg')">
+      <div class="card__body">
+        <p class="card__text">«В уходящем году было всякое, но обещаю: в новом году драм больше не будет — только комедия.» <span class="card__ref">[7]</span></p>
+      </div>
+    </section>
+
+    <section class="card card--right reveal" style="--cover: url('assets/covers/spektakl.jpg')">
+      <div class="card__body">
+        <p class="card__text">«Этот год был ярким спектаклем, но спектакль окончен, гаснет свет, и начинается наша новая глава. С Новым годом!» <span class="card__ref">[8]</span></p>
+      </div>
+    </section>
+
+    <!-- Финал: список источников и подарок-коробка -->
+    <section class="final reveal">
+      <p class="eyebrow">А теперь главное</p>
+      <h2 class="sources-title">Список использованных источников</h2>
+      <ol class="sources-list">
+        <li>«Шагай» — Полина Гагарина</li>
+        <li>«Колыбельная» — Полина Гагарина</li>
+        <li>«Плечики» — Полина Гагарина</li>
+        <li>«Кукушка» — <s>Виктор Цой</s> Полина Гагарина</li>
+        <li>«Обезоружена» — Полина Гагарина</li>
+        <li>«Мы — Вселенная» — Полина Гагарина</li>
+        <li>«Драмы больше нет» — Полина Гагарина</li>
+        <li>«Спектакль окончен» — Полина Гагарина</li>
+      </ol>
+
+      <div class="discover">
+        <div class="discover__hint">
+          <p class="discover__text">Узнать подробнее</p>
+          <svg class="discover__arrow" viewBox="0 0 200 120" fill="none" aria-hidden="true">
+            <path d="M22 14 C 8 72, 58 104, 158 92" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" />
+            <path d="M150 76 L 178 92 L 150 108" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+
+        <label for="sourcesToggle" class="gift-btn" id="sourcesBtn" role="button" tabindex="0">
+          <span class="gift" aria-hidden="true">
+            <span class="gift__lid"></span>
+            <span class="gift__box"></span>
+          </span>
+          <span class="gift__caption">Открыть</span>
+        </label>
+      </div>
+    </section>
+  </main>
+
+  <!-- Окошко с источниками -->
+  <input type="checkbox" id="sourcesToggle" class="sources-toggle" aria-label="Открыть источники" />
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <label for="sourcesToggle" class="modal__backdrop" aria-label="Закрыть"></label>
+    <div class="modal__window">
+      <h3 id="modalTitle">Список использованных источников</h3>
+      <p class="modal__text">Подробнее ознакомиться с источниками вы сможете 25 февраля в 19:00 в СКК Дворец спорта им. Высоцкого по адресу ул. Молодогвардейская 222</p>
+      <label for="sourcesToggle" class="modal__close">Закрыть</label>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Сделано с любовью</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

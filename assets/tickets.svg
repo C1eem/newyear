@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-label="Два билета на концерт Полины Гагариной 25 февраля в 19:00, СКК Дворец спорта им. Высоцкого, ул. Молодогвардейская 222">
+  <defs>
+    <linearGradient id="ticket" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#155238"/>
+      <stop offset="0.55" stop-color="#0d2b2e"/>
+      <stop offset="1" stop-color="#6b1326"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0c2"/>
+      <stop offset="0.5" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#c9962f"/>
+    </linearGradient>
+    <linearGradient id="stub" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a3122a"/>
+      <stop offset="1" stop-color="#6b0c1c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Билет 1 -->
+  <g transform="translate(50 30) rotate(-1.5 450 130)">
+    <rect width="900" height="260" rx="18" fill="url(#ticket)" stroke="url(#gold)" stroke-width="2.5"/>
+    <rect x="14" y="14" width="872" height="232" rx="12" fill="none" stroke="rgba(255,209,102,0.35)" stroke-width="1"/>
+    <!-- отрывная часть -->
+    <rect x="690" y="2" width="208" height="256" rx="16" fill="url(#stub)"/>
+    <rect x="690" y="2" width="30" height="256" fill="url(#stub)"/>
+    <line x1="690" y1="16" x2="690" y2="244" stroke="rgba(255,209,102,0.7)" stroke-width="2" stroke-dasharray="7 7"/>
+    <circle cx="690" cy="0" r="12" fill="#0b1a16"/>
+    <circle cx="690" cy="260" r="12" fill="#0b1a16"/>
+
+    <text x="44" y="56" font-family="Arial, sans-serif" font-size="15" fill="#ffd166" letter-spacing="5">КОНЦЕРТ · 6+</text>
+    <text x="44" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#fff0c2" letter-spacing="1.5">ПОЛИНА ГАГАРИНА</text>
+    <text x="44" y="152" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="30" fill="#ffd166" letter-spacing="1">25 ФЕВРАЛЯ · 19:00</text>
+    <line x1="44" y1="172" x2="666" y2="172" stroke="rgba(255,209,102,0.35)"/>
+    <text x="44" y="202" font-family="Arial, sans-serif" font-size="16" fill="#f7f4ec" letter-spacing="1.5">СКК «ДВОРЕЦ СПОРТА» им. ВЫСОЦКОГО</text>
+    <text x="44" y="228" font-family="Arial, sans-serif" font-size="14" fill="#d7e2dc" letter-spacing="1">ул. Молодогвардейская, 222, Самара</text>
+
+    <text x="716" y="46" font-family="Arial, sans-serif" font-size="13" fill="#ffd166" letter-spacing="3">СЕКТОР A</text>
+    <text x="716" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#fff0c2">РЯД 5</text>
+    <text x="716" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#fff0c2">МЕСТО 12</text>
+    <!-- штрих-код -->
+    <g fill="#fff0c2">
+      <rect x="716" y="140" width="3" height="56"/><rect x="722" y="140" width="6" height="56"/><rect x="732" y="140" width="2" height="56"/><rect x="738" y="140" width="5" height="56"/><rect x="747" y="140" width="2" height="56"/><rect x="753" y="140" width="7" height="56"/><rect x="764" y="140" width="3" height="56"/><rect x="771" y="140" width="2" height="56"/><rect x="777" y="140" width="6" height="56"/><rect x="787" y="140" width="3" height="56"/><rect x="794" y="140" width="2" height="56"/><rect x="800" y="140" width="5" height="56"/><rect x="809" y="140" width="2" height="56"/><rect x="815" y="140" width="4" height="56"/><rect x="823" y="140" width="6" height="56"/><rect x="833" y="140" width="2" height="56"/><rect x="839" y="140" width="3" height="56"/><rect x="846" y="140" width="6" height="56"/><rect x="856" y="140" width="2" height="56"/><rect x="862" y="140" width="5" height="56"/><rect x="871" y="140" width="3" height="56"/>
+    </g>
+    <text x="716" y="222" font-family="Arial, sans-serif" font-size="13" fill="#fff0c2" letter-spacing="2">№ 0412 256</text>
+  </g>
+
+  <!-- Билет 2 -->
+  <g transform="translate(50 310) rotate(1.5 450 130)">
+    <rect width="900" height="260" rx="18" fill="url(#ticket)" stroke="url(#gold)" stroke-width="2.5"/>
+    <rect x="14" y="14" width="872" height="232" rx="12" fill="none" stroke="rgba(255,209,102,0.35)" stroke-width="1"/>
+    <rect x="690" y="2" width="208" height="256" rx="16" fill="url(#stub)"/>
+    <rect x="690" y="2" width="30" height="256" fill="url(#stub)"/>
+    <line x1="690" y1="16" x2="690" y2="244" stroke="rgba(255,209,102,0.7)" stroke-width="2" stroke-dasharray="7 7"/>
+    <circle cx="690" cy="0" r="12" fill="#0b1a16"/>
+    <circle cx="690" cy="260" r="12" fill="#0b1a16"/>
+
+    <text x="44" y="56" font-family="Arial, sans-serif" font-size="15" fill="#ffd166" letter-spacing="5">КОНЦЕРТ · 6+</text>
+    <text x="44" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#fff0c2" letter-spacing="1.5">ПОЛИНА ГАГАРИНА</text>
+    <text x="44" y="152" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="30" fill="#ffd166" letter-spacing="1">25 ФЕВРАЛЯ · 19:00</text>
+    <line x1="44" y1="172" x2="666" y2="172" stroke="rgba(255,209,102,0.35)"/>
+    <text x="44" y="202" font-family="Arial, sans-serif" font-size="16" fill="#f7f4ec" letter-spacing="1.5">СКК «ДВОРЕЦ СПОРТА» им. ВЫСОЦКОГО</text>
+    <text x="44" y="228" font-family="Arial, sans-serif" font-size="14" fill="#d7e2dc" letter-spacing="1">ул. Молодогвардейская, 222, Самара</text>
+
+    <text x="716" y="46" font-family="Arial, sans-serif" font-size="13" fill="#ffd166" letter-spacing="3">СЕКТОР A</text>
+    <text x="716" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#fff0c2">РЯД 5</text>
+    <text x="716" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#fff0c2">МЕСТО 13</text>
+    <g fill="#fff0c2">
+      <rect x="716" y="140" width="3" height="56"/><rect x="722" y="140" width="6" height="56"/><rect x="732" y="140" width="2" height="56"/><rect x="738" y="140" width="5" height="56"/><rect x="747" y="140" width="2" height="56"/><rect x="753" y="140" width="7" height="56"/><rect x="764" y="140" width="3" height="56"/><rect x="771" y="140" width="2" height="56"/><rect x="777" y="140" width="6" height="56"/><rect x="787" y="140" width="3" height="56"/><rect x="794" y="140" width="2" height="56"/><rect x="800" y="140" width="5" height="56"/><rect x="809" y="140" width="2" height="56"/><rect x="815" y="140" width="4" height="56"/><rect x="823" y="140" width="6" height="56"/><rect x="833" y="140" width="2" height="56"/><rect x="839" y="140" width="3" height="56"/><rect x="846" y="140" width="6" height="56"/><rect x="856" y="140" width="2" height="56"/><rect x="862" y="140" width="5" height="56"/><rect x="871" y="140" width="3" height="56"/>
+    </g>
+    <text x="716" y="222" font-family="Arial, sans-serif" font-size="13" fill="#fff0c2" letter-spacing="2">№ 0412 257</text>
+  </g>
+</svg>
